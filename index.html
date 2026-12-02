@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MindMatch - The Memory Adventure">
+  <title>MindMatch | Sanrio Sweet Memories</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#" data-home>
+      <span class="brand-mark">M</span>
+      <span>MIND<span class="brand-accent">MATCH</span></span>
+    </a>
+    <span class="course-tag">CC104 · DATA STRUCTURES & ALGORITHMS</span>
+  </header>
+
+  <main class="app-shell">
+
+    <section id="home-screen" class="screen active">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">🎀 A CUTE MEMORY MATCHING GAME</p>
+
+          <h1>
+            Play, match, and smile.<br>
+            <span class="gradient-text">Enter the Sanrio world.</span>
+          </h1>
+
+          <p class="hero-description">
+            Flip the cards, discover matching pairs, and take on
+            a sweet memory adventure through five cute worlds.
+          </p>
+
+          <div class="hero-actions">
+            <button class="btn btn-primary btn-large" id="start-classic">
+              Play Classic →
+            </button>
+
+            <button class="btn btn-secondary btn-large" id="open-adventure">
+              Adventure Mode ✦
+            </button>
+          </div>
+
+          <div class="hero-note">
+            ✧ 12 cards · 6 pairs · Lots of cuteness ♡
+          </div>
+        </div>
+
+        <div class="hero-art">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+
+          <div class="floating-card card-back card-back-one">✦</div>
+          <div class="floating-card card-front card-front-one">🐰</div>
+          <div class="floating-card card-front card-front-two">🪐</div>
+          <div class="floating-card card-back card-back-two">♡</div>
+
+          <div class="art-spark spark-one">✧</div>
+          <div class="art-spark spark-two">✦</div>
+
+          <div class="art-caption">
+            SWEET MEMORIES<br>AND CUTE MATCHES
+          </div>
+        </div>
+      </div>
+
+      <section class="mode-section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">CHOOSE YOUR CUTE ADVENTURE</p>
+            <h2>Two lovely ways to play</h2>
+          </div>
+          <span class="section-count">01 / 02</span>
+        </div>
+
+        <div class="mode-grid">
+          <article class="mode-card classic-card">
+            <div class="mode-icon">▦</div>
+            <span class="mode-label">ENDLESS PRACTICE</span>
+            <h3>Classic Mode</h3>
+            <p>
+              Relax, focus, and match all six pairs
+              using as few attempts as possible.
+            </p>
+            <button class="text-button" id="classic-link">
+              Play classic ↗
+            </button>
+          </article>
+
+          <article class="mode-card adventure-card">
+            <div class="mode-icon">✦</div>
+            <span class="mode-label">FIVE WORLDS TO EXPLORE</span>
+            <h3>Adventure Mode</h3>
+            <p>
+              Travel through themed stages.
+              Complete each memory challenge to unlock the next world.
+            </p>
+            <button class="text-button" id="adventure-link">
+              Explore worlds ↗
+            </button>
+          </article>
+        </div>
+      </section>
+    </section>
+
+    <section id="adventure-screen" class="screen">
+      <div class="page-heading">
+        <button class="back-button" data-home>← Back</button>
+        <p class="eyebrow">YOUR JOURNEY BEGINS HERE</p>
+        <h1>Adventure <span class="gradient-text">Map</span></h1>
+        <p class="muted">
+          Complete a world to unlock the next one.
+          Every stage uses the same 12-card memory challenge.
+        </p>
+      </div>
+
+      <div class="progress-panel">
+        <div>
+          <span class="panel-label">YOUR PROGRESS</span>
+          <strong id="adventure-progress">0 / 5 worlds completed</strong>
+        </div>
+        <div class="progress-track">
+          <div id="adventure-progress-fill" class="progress-fill"></div>
+        </div>
+      </div>
+
+      <div id="level-grid" class="level-grid"></div>
+    </section>
+
+    <section id="game-screen" class="screen">
+      <div class="game-heading">
+        <button class="back-button" id="leave-game">← Menu</button>
+
+        <div class="game-title-wrap">
+          <p class="eyebrow" id="game-mode-label">CLASSIC MODE</p>
+          <h1 id="game-title">Memory Challenge</h1>
+        </div>
+
+        <button class="btn btn-small btn-secondary" id="restart-game">
+          ↻ Restart
+        </button>
+      </div>
+
+      <div class="game-info">
+        <div class="stat-box">
+          <span class="stat-icon">◷</span>
+          <div>
+            <small>TIME</small>
+            <strong id="timer">00:00</strong>
+          </div>
+        </div>
+
+        <div class="stat-box">
+          <span class="stat-icon">↗</span>
+          <div>
+            <small>ATTEMPTS</small>
+            <strong id="attempts">0</strong>
+          </div>
+        </div>
+
+        <div class="stat-box">
+          <span class="stat-icon">◇</span>
+          <div>
+            <small>PAIRS FOUND</small>
+            <strong id="pairs-found">0 / 6</strong>
+          </div>
+        </div>
+
+        <div class="stat-box">
+          <span class="stat-icon">★</span>
+          <div>
+            <small>SCORE</small>
+            <strong id="score">0</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="game-message" id="game-message">
+        Find all six cute matching pairs. Choose two cards to begin!
+      </div>
+
+      <div id="card-grid" class="card-grid"
+           aria-label="Memory matching cards">
+      </div>
+
+      <p class="game-tip">
+        <span>TIP</span>
+        Remember the cards you have already revealed.
+        Fewer attempts earn a better score!
+      </p>
+    </section>
+
+    <section id="about-screen" class="screen">
+      <div class="page-heading">
+        <button class="back-button" data-home>← Back</button>
+        <p class="eyebrow">THE PEOPLE BEHIND THE PROJECT</p>
+        <h1>Meet the <span class="gradient-text">Developers</span></h1>
+        <p class="muted">
+          A team effort built with creativity, logic, and collaboration.
+        </p>
+      </div>
+
+      <div class="team-grid">
+        <article class="member-card">
+          <div class="member-avatar">KJ</div>
+          <h3>Keesha Javar</h3>
+          <span class="role">UI / UX DESIGN</span>
+          <p>Designed the interface layout, visual theme, and player experience.</p>
+        </article>
+
+        <article class="member-card">
+          <div class="member-avatar">SR</div>
+          <h3>Ayhen Rayray</h3>
+          <span class="role">FRONT-END DEVELOPMENT</span>
+          <p>Worked on the page structure, game screens, navigation, and interface elements.</p>
+        </article>
+
+        <article class="member-card">
+          <div class="member-avatar">RV</div>
+          <h3>Ricalyn Velasquez</h3>
+          <span class="role">GAME LOGIC</span>
+          <p>Worked on card flipping, pair comparison, and matching game rules.</p>
+        </article>
+
+        <article class="member-card">
+          <div class="member-avatar">CP</div>
+          <h3>Carlito Palaganas</h3>
+          <span class="role">DSA IMPLEMENTATION</span>
+          <p>Worked on the card array, shuffling algorithm, and game-state handling.</p>
+        </article>
+
+        <article class="member-card">
+          <div class="member-avatar">JI</div>
+          <h3>Janjo Igne</h3>
+          <span class="role">TESTING & DOCUMENTATION</span>
+          <p>Worked on testing gameplay, checking invalid actions, and preparing project documentation.</p>
+        </article>
+      </div>
+
+      <p class="edit-note">
+        Note: Edit these suggested contributions to reflect each member's actual work.
+      </p>
+
+      <div class="submission-panel">
+        <span class="panel-label">PROJECT SUBMISSION</span>
+        <h2>
+          Submitted to
+          <span class="gradient-text">Sir Jackson Soriano</span>
+        </h2>
+        <p>CC104 · Data Structures and Algorithms</p>
+        <p class="submission-small">MindMatch — The Memory Adventure</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 MINDMATCH</span>
+    <nav>
+      <button data-home>Home</button>
+      <button id="footer-about">About Developers</button>
+    </nav>
+    <span>BUILT FOR CC104</span>
+  </footer>
+
+  <div id="win-modal" class="modal"
+       role="dialog" aria-modal="true"
+       aria-labelledby="win-title">
+    <div class="modal-card">
+      <div class="win-symbol">✦</div>
+      <p class="eyebrow">CHALLENGE COMPLETED</p>
+      <h2 id="win-title">
+        Brilliantly <span class="gradient-text">done!</span>
+      </h2>
+      <p id="win-description" class="muted">You found every pair.</p>
+
+      <div class="win-stats">
+        <div>
+          <small>TIME</small>
+          <strong id="final-time">00:00</strong>
+        </div>
+        <div>
+          <small>ATTEMPTS</small>
+          <strong id="final-attempts">0</strong>
+        </div>
+        <div>
+          <small>SCORE</small>
+          <strong id="final-score">0</strong>
+        </div>
+      </div>
+
+      <button class="btn btn-primary btn-large full-width"
+              id="win-continue">
+        Continue
+      </button>
+    </div>
+  </div>
+
+  <script src="js/game.js"></script>
+</body>
+</html>
