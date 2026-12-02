@@ -1,0 +1,209 @@
+MINDMATCH: MEMORY ADVENTURE GAME
+
+Data Structures and Algorithms Project
+
+A Cute Pastel-Themed Memory Matching Game
+
+---
+
+📌 PROJECT DESCRIPTION
+
+MindMatch is a fun and interactive memory matching game developed as a Data Structures and Algorithms (DSA) project.
+
+The game challenges players to test and improve their memory by flipping cards and finding matching pairs. It features a cute pastel-inspired design with colorful game elements and an adventure-themed experience.
+
+Players can enjoy Classic Mode or explore different themed maps in Adventure Mode.
+
+🎯 PROJECT OBJECTIVES
+
+The main objectives of MindMatch are:
+
+- To develop a simple and enjoyable memory matching game.
+- To apply basic Data Structures and Algorithms concepts.
+- To improve players' memory and concentration.
+- To demonstrate the use of HTML, CSS, and JavaScript.
+- To create an interactive and user-friendly gaming experience.
+- To combine creativity, programming, and problem-solving skills.
+
+🎮 GAME FEATURES
+
+1. Start Screen
+
+- Displays the MindMatch game title.
+- Provides access to the available game modes.
+- Introduces the game to the players.
+
+2. Classic Mode
+
+- Players flip cards to find matching pairs.
+- Cards are displayed in a game grid.
+- Players must remember the positions of previously revealed cards.
+- The objective is to match all available pairs.
+
+3. Adventure Mode
+
+Adventure Mode allows players to explore five different themed maps.
+
+Available Adventure Maps:
+
+1. 🌳 Enchanted Forest
+   
+   - A magical forest filled with flowers, trees, and cute decorations.
+   - Green and pastel pink color theme.
+
+2. 💎 Crystal Cave
+   
+   - A fantasy cave filled with glowing crystals and sparkling decorations.
+   - Lavender and purple color theme.
+
+3. 🏰 Lost Kingdom
+   
+   - A magical kingdom featuring castles and royal decorations.
+   - Pink and white color theme.
+
+4. 🐉 Dragon Valley
+   
+   - A fantasy valley featuring mountains and cute dragon-inspired decorations.
+   - Blue and violet color theme.
+
+5. 👑 Treasure Castle
+   
+   - A royal castle filled with treasures, gems, and golden decorations.
+   - Gold and pastel pink color theme.
+
+4. Cute Pastel Design
+
+- Pink and pastel-inspired interface.
+- Rounded buttons and colorful game cards.
+- Cute decorations and fantasy-inspired visuals.
+- Different color themes for each adventure map.
+
+5. Memory Matching Mechanics
+
+- Players can flip cards to reveal their contents.
+- Matching cards remain revealed.
+- Non-matching cards are turned face down again.
+- Players aim to complete all matching pairs.
+
+🕹️ HOW TO PLAY
+
+1. Open the MindMatch game.
+2. Select your preferred game mode.
+3. Choose an adventure map if playing Adventure Mode.
+4. Click or tap a card to reveal its content.
+5. Select another card to find its matching pair.
+6. Remember the location of the cards.
+7. Continue until all pairs are matched.
+8. Complete the game and enjoy!
+
+🛠️ TECHNOLOGIES USED
+
+The project uses the following technologies:
+
+- HTML5 – Used to create the structure and content of the game.
+- CSS3 – Used to design the interface, colors, layouts, and animations.
+- JavaScript – Used to implement the game logic, card flipping, matching mechanics, and interactions.
+- Visual Studio Code – Used as the development environment.
+- Microsoft Edge – Used to run and test the game.
+
+🧠 DATA STRUCTURES AND ALGORITHMS CONCEPTS
+
+The project demonstrates programming concepts such as:
+
+- Arrays – Used to store and organize card information.
+- Randomization – Used to shuffle the cards.
+- Conditional Statements – Used to determine whether two selected cards match.
+- Functions – Used to organize and execute different game operations.
+- Event Handling – Used to respond to player actions such as clicking cards.
+- Loops and Iteration – Used when processing and displaying game elements.
+
+📁 PROJECT STRUCTURE
+
+MindMatch-DSA-Project/
+│
+├── index.html
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── game.js
+│
+├── assets/
+│   └── developers/
+│       └── (Developer Photos)
+│
+└── README.md
+
+File Descriptions
+
+- "index.html" – Contains the main structure and sections of the game.
+- "css/style.css" – Contains the design, layout, colors, and visual styling.
+- "js/game.js" – Contains the game logic and interactive functions.
+- "assets/developers/" – Stores the photos used in the About Developers section.
+- "README.md" – Contains the project information and documentation.
+
+👥 ABOUT THE DEVELOPERS
+
+The MindMatch project was developed by the following members:
+
+1. Keesha Javar
+
+Role: UI/UX Design
+
+Contributed to the visual design, interface layout, and overall appearance of the game.
+
+2. Ayhen Rayray
+
+Role: Front-End Development
+
+Contributed to the website structure, game screens, and interface elements.
+
+3. Ricalyn Velasquez
+
+Role: Game Design
+
+Contributed to the game concept, visual elements, and gameplay ideas.
+
+4. Carlito Palaganas
+
+Role: Documentation and Testing
+
+Contributed to project documentation, testing, and checking the game experience.
+
+5. Janjo Igne
+
+Role: JavaScript and Game Logic
+
+Contributed to the game mechanics, card matching system, and interactive functions.
+
+Note: The listed roles and contributions are suggested descriptions. Update them to reflect each member's actual work.
+
+🌸 PROJECT THEME
+
+MindMatch uses a cute Sanrio-inspired pastel theme combined with a fantasy adventure concept.
+
+The design focuses on:
+
+- Pastel pink and purple colors.
+- Cute and friendly visual elements.
+- Colorful adventure environments.
+- Simple and accessible navigation.
+- A fun and relaxing gaming atmosphere.
+
+📚 CONCLUSION
+
+MindMatch demonstrates how programming concepts can be applied to create an interactive and enjoyable game.
+
+Through this project, the developers were able to practice programming, problem-solving, creativity, teamwork, and the application of Data Structures and Algorithms concepts.
+
+The project aims to provide players with an entertaining memory game while demonstrating the importance of logical thinking and programming skills.
+
+---
+
+PROJECT TITLE: MindMatch: Memory Adventure Game
+SUBJECT: Data Structures and Algorithms
+DEVELOPMENT TOOL: Visual Studio Code
+PROGRAMMING LANGUAGES: HTML, CSS, and JavaScript
+
+Developed with 💗 by the MindMatch Team.
